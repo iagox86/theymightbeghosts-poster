@@ -73,3 +73,13 @@ events.yml fields) is documented in SKILL.md under "Syncing to the live site" - 
 `git add`/`commit`/`push` in that repo; that's left to the user.
 
 This repo itself is not a git repository; `../theymightbeghosts` is.
+
+## After finishing a poster with the full lineup
+
+Once a poster's config is final (full lineup locked, including any magic/special
+guests), remind Ron to do these three things - they are manual and not something
+Claude does automatically:
+
+1. Post to social media (Instagram/Bluesky).
+2. Send Jules the poster.
+3. Update the live site (see "Cross-repo relationship" above).

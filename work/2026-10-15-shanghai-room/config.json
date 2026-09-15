@@ -1,0 +1,15 @@
+{
+  "kicker": "LIVE IMPROV  /  FREE SHOW",
+  "title_lines": ["Improv", "Night"],
+  "accent": [234, 100, 83],
+  "featuring_label": "FEATURING",
+  "acts": [
+    { "name": "Hopscotch", "logo": null }
+  ],
+  "special_guest": "plus special guests . . .",
+  "venue": "THE SHANGHAI ROOM",
+  "address": "8580 Greenwood Ave N, Seattle, WA 98103",
+  "date": "THURSDAY, OCTOBER 15, 2026",
+  "times": "Doors 6:30 PM  /  Show 7:00 PM",
+  "admission": "FREE ADMISSION"
+}
